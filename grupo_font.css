@@ -1,0 +1,28 @@
+body{
+background-color: beige;
+color: violet
+}
+
+p{
+
+    font-weight: bold;
+    line-height: 250%; 
+    /*line heightaltura entre linhas linha*/
+    /* estilização da fonte exemplo: negrito largura da fonte*/
+}
+
+span{
+
+display: block; 
+/* faz com que a tag ocupe toda linha */
+font-style: italic; 
+/* estilo da fonte */
+text-align:center; 
+/* alinhamento de texto */
+}
+h1 {
+text-align: center;
+text-shadow: 5px 5px 5px rgb(26, 14, 131);
+/* sombra de texto, outro texto por baixo da letra
+ */
+}

@@ -1,0 +1,23 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Saira+Stencil:ital,wght@0,100..900;1,100..900&display=swap'); */
+
+body{
+background-color: rgb(206, 61, 61);
+/* variam de 0 a 255 palheta de cores */
+color: rgb(111, 160, 37)
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+h1{
+font-family: "Saira Stencil", sans-serif;
+/* tamanho padrão (font size): 32 */
+}
+p{
+    font-family: "Saira Stencil", sans-serif;    
+}
+p{
+font size: 40px; 
+/* (tamanho da font) tamanho padrão
+ 16 */ 
+ /* unidade absoluta */
+ /* font size pode ser: px (pixel) cm (centimetros,in (polegadas) ou % (pocentagem)*/
